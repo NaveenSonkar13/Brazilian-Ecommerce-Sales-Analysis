@@ -87,9 +87,17 @@ The main objectives are:
 
 ## 6. Dashboard Features & Visual Walkthrough
 
-### Page 1 – Sales & Delivery Overview
+### Dashboard Preview
 
-**Sales & Delivery Overview**
+**Page 1 – Sales & Delivery Overview**
+
+![Sales and Delivery Overview](https://raw.githubusercontent.com/NaveenSonkar13/Brazilian-Ecommerce-Sales-Analysis/refs/heads/main/Brazilian%20E-commerce%20sales%20analytics%201.JPG)
+
+**Page 2 – Product & Sales Analysis**
+
+![Product and Sales Analysis](https://raw.githubusercontent.com/NaveenSonkar13/Brazilian-Ecommerce-Sales-Analysis/refs/heads/main/Brazilian%20E-commerce%20sales%20analytics%202.JPG)
+
+### Page 1 – Sales & Delivery Overview
 
 **A. Key Performance Indicators (KPI Cards)**
 
@@ -116,73 +124,45 @@ These KPIs provide a quick overview of sales activity, order fulfillment, and de
 
 **B. Order Status Distribution**
 
-A horizontal bar chart displays the distribution of orders across different statuses:
-
-- Delivered
-- Shipped
-- Cancelled
-- Processing
-- Invoiced
-- Unavailable
-- Approved
-
-This visual helps compare order fulfillment stages and identify the distribution of order statuses.
+A horizontal bar chart displays the distribution of orders across different statuses.
 
 **C. Revenue by Payment Type**
 
-A column chart displays payment value distribution across payment methods:
-
-- Credit Card
-- Boleto
-- Voucher
-- Debit Card
-- Not Defined
-
-This helps explore customer payment behavior and payment method contribution.
+A column chart displays payment value distribution across payment methods.
 
 **D. Monthly Order Trend**
 
 A line chart displays monthly order volume based on order purchase dates.
 
-It helps identify changes in order activity and monthly sales patterns.
-
 **E. Order Date Filter**
 
-An interactive date range slicer allows users to select a specific order period and analyze the report for the selected date range.
+An interactive date range slicer allows users to analyze the report for a selected period.
 
 ### Page 2 – Product & Sales Analysis
-
-**Product & Sales Analysis**
 
 **A. Top 10 Product Categories by Sales**
 
 A horizontal bar chart compares the top 10 product categories based on sales value.
 
-It helps identify product categories contributing the most to sales.
-
 **B. Revenue by Payment Type**
 
-A column chart provides another view of payment value distribution across different payment methods.
+A column chart compares payment value across payment methods.
 
 **C. Sales by Customer State**
 
 A horizontal bar chart compares sales contribution across Brazilian customer states.
 
-It helps identify geographical differences in sales performance.
-
 **D. Late Delivered Orders by Year and Month**
 
-A line chart tracks late delivered orders over time using the order purchase date hierarchy.
-
-It helps explore monthly variations in late delivery volume.
+A line chart tracks late delivered orders over time.
 
 **E. Monthly Revenue Trend**
 
-A line chart visualizes monthly payment value trends over time, helping users identify periods of higher or lower revenue.
+A line chart visualizes monthly payment value trends.
 
 **F. Order Date Filter**
 
-An interactive date slicer allows users to filter the report by the selected order period.
+An interactive date slicer filters the report by the selected order period.
 
 ## 7. Business Questions & Analytical Use Cases
 
